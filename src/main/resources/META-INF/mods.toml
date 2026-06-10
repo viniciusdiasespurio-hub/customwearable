@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[52,)"
+license = "MIT"
+
+[[mods]]
+    modId = "customwearable"
+    version = "1.0.0"
+    displayName = "Custom Wearable"
+    description = '''
+Customize o tamanho e slot de qualquer item vestível no Minecraft!
+- Coloque qualquer item em qualquer slot de armadura
+- Até 3 itens por slot
+- Escala visual de 0.1x até 3.0x
+- Abra o menu com a tecla V
+'''
+
+[[dependencies.customwearable]]
+    modId = "forge"
+    mandatory = true
+    versionRange = "[52,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.customwearable]]
+    modId = "minecraft"
+    mandatory = true
+    versionRange = "[1.21.1,1.22)"
+    ordering = "NONE"
+    side = "BOTH"
